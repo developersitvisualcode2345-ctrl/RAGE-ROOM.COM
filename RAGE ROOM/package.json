@@ -1,0 +1,13 @@
+{
+  "name": "rage-room-website",
+  "version": "1.0.0",
+  "description": "Ultimate Rage Room website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "nodemailer": "^6.9.7"
+  }
+}
